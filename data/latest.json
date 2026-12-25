@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T13:53:21+00:00",
+ "generatedAt": "2026-12-25T19:53:00+00:00",
  "runDate": "2026-12-25",
  "count": 192,
  "assets": {
@@ -5942,5 +5942,18 @@
   }
  },
  "errors": {},
- "kept": []
+ "kept": [
+  "fujik",
+  "furuk",
+  "wst",
+  "advantest",
+  "nre",
+  "hitachi",
+  "unitree",
+  "hds",
+  "nabtesco",
+  "thk",
+  "canon",
+  "nikon"
+ ]
 }
