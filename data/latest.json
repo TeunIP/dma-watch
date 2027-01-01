@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T06:59:44+00:00",
+ "generatedAt": "2027-01-01T16:45:39+00:00",
  "runDate": "2027-01-01",
  "count": 192,
  "assets": {
@@ -5942,31 +5942,5 @@
   }
  },
  "errors": {},
- "kept": [
-  "shell",
-  "ho",
-  "air",
-  "kie",
-  "besi",
-  "solb",
-  "umi",
-  "ba",
-  "chg",
-  "rr",
-  "asml",
-  "aalb",
-  "ad",
-  "ca",
-  "tsco",
-  "jmt",
-  "bn",
-  "micc",
-  "heia",
-  "una",
-  "or",
-  "rkt",
-  "loup",
-  "cwk",
-  "ffarm"
- ]
+ "kept": []
 }
